@@ -52,6 +52,8 @@ The software should make Sharing, Audit and Recovery easier, faster, and less er
 
 The same shares can be generated or recovered using printed or engraved tables, a basic calculator, modular arithmetic, and precomputed Lagrange coefficients. In other words: use software when you can; keep the fully manual ceremony path specified for when you cannot.
 
+People outside the project have run these ceremonies by hand. The non-normative record is [`docs/validation-study.md`](docs/validation-study.md).
+
 ## Why Per-Share Audit Matters
 
 Long-term, geographically distributed backups should be checkable before the day they are needed. DuraShare defines a separate **Share Audit Ceremony**: one physical share can be audited at a time, wherever it is stored, without gathering a threshold set, combining shares, or exposing the mnemonic. In many backup systems, a meaningful audit effectively becomes a recovery drill: enough shares must be brought together to reconstruct or nearly reconstruct the secret, increasing coordination burden and creating an unnecessary exposure event. Here, Share Audit and Recovery are separate ceremonies.
@@ -193,6 +195,8 @@ Dated public discussion of the protocol. This is not an endorsement.
 - 2026-10-15 - [DuraShare Challenge at TABConf 8](https://x.com/renatoslopes/status/2110929151884656820) - first DuraShare Challenge, where participants received three independent shares from a complete 3-of-5 DuraShare row (3 words plus checksum) and raced to recover it manually. [Andrew Poelstra](https://github.com/apoelstra) won.
 - 2026-11-21 - [Workshop DuraShare at Bitfest 2026](https://pretalx.bitfest.uk/bitfest-2026/talk/EKAY9N/) - workshop presented DuraShare in Software (HTML), including Share Audit with the Transport Hash and Manual Authentication Tag (MAT). Participants manually recovered from a 3-of-5 DuraShare row (3 words plus checksum). All participants were able to complete the full task.
 - 2026-11-21 - [DuraShare Challenge at Bitfest 2026](https://grifortis.com/pages/bitfest) - Participants received three independent shares from a complete 3-of-5 DuraShare row (3 words plus checksum) and raced to recover it manually. The winner, with a time of 11 minutes 38 seconds, chose to remain anonymous. Second place, with 12 minutes 22 seconds, was [PilgrimB](https://x.com/renatoslopes/status/2124445741360054505). Third place, with 15 minutes 10 seconds, also chose to remain anonymous.
+
+**Current total of people attempting and completing a 3 word + checksum manual recovery:** 34 of 34, all within 20 minutes. Know more here: [`docs/validation-study.md`](docs/validation-study.md).
 
 ## People
 
