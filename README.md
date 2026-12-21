@@ -196,9 +196,9 @@ Dated public discussion of the protocol. This is not an endorsement.
 - 2026-11-21 - [Workshop DuraShare at Bitfest 2026](https://pretalx.bitfest.uk/bitfest-2026/talk/EKAY9N/) - workshop presented DuraShare in Software (HTML), including Share Audit with the Transport Hash and Manual Authentication Tag (MAT). Participants manually recovered from a 3-of-5 DuraShare row (3 words plus checksum). All participants were able to complete the full task.
 - 2026-11-21 - [DuraShare Challenge at Bitfest 2026](https://grifortis.com/pages/bitfest) - Participants received three independent shares from a complete 3-of-5 DuraShare row (3 words plus checksum) and raced to recover it manually. The winner, with a time of 11 minutes 38 seconds, chose to remain anonymous. Second place, with 12 minutes 22 seconds, was [PilgrimB](https://x.com/renatoslopes/status/2124445741360054505). Third place, with 15 minutes 10 seconds, also chose to remain anonymous.
 - 2026-11-26 - [São Paulo BitDevs, Seminário Socrático 050](https://saopaulobitdevs.org/2026-11-26-socratic-seminar-050) - update on the number of people interacting with the manual math and discussion on the new implementation architectural design (potentially a Rust lib + builds to run in Linux, macOS and Windows).
+- 2026-12-17 - [DuraShare Challenge at São Paulo BitDevs 51](https://grifortis.com/pages/saopaulobitdevs51) - Participants received three independent shares from a complete 3-of-5 DuraShare row (3 words plus checksum) and raced to recover it manually. The winner, with a time of 8 minutes 40 seconds, was [Nickolas Goline](https://x.com/renatoslopes/status/2133990863605002737).
 
-
-**Current total of people attempting and completing a 3 word + checksum manual recovery:** 34 of 34, all within 20 minutes (best time 11 min 38 s). Know more here: [`docs/validation-study.md`](docs/validation-study.md).
+**Current total of people attempting and completing a 3 word + checksum manual recovery:** 39 of 43, all within 34 minutes (best time 8 min 40 s). Know more here: [`docs/validation-study.md`](docs/validation-study.md).
 
 ## People
 
